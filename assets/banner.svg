@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0c29" />
+      <stop offset="50%" stop-color="#1b1448" />
+      <stop offset="100%" stop-color="#24243e" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff0050" />
+      <stop offset="50%" stop-color="#ff7a00" />
+      <stop offset="100%" stop-color="#ffd000" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff0050" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ff0050" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs -->
+  <circle cx="180" cy="90" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="180;230;180" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="90;120;90" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1020" cy="230" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="1020;970;1020" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="230;190;230" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Decorative Sparkles (kept away from center text) -->
+  <circle cx="110" cy="250" r="3" fill="#ffd000" opacity="0.8">
+    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1090" cy="70" r="3.5" fill="#ff0050" opacity="0.8">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="960" cy="55" r="2.5" fill="#38bdf8" opacity="0.7">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="4s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Foreground: Title & Subtitle -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <!-- Top Pill -->
+    <rect x="465" y="48" width="270" height="30" rx="15" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" stroke-width="1" />
+    <text x="600" y="68" font-size="13" font-weight="600" fill="#ffd000" letter-spacing="1.2">CREATOR ECONOMY • $1B+ CLUB</text>
+
+    <!-- Main Title -->
+    <text x="600" y="148" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome YouTube Creator Unicorns
+    </text>
+
+    <!-- Accent Underline -->
+    <rect x="420" y="168" width="360" height="4" rx="2" fill="url(#accentGrad)">
+      <animate attributeName="width" values="320;380;320" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="x" values="440;410;440" dur="5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Subtitle -->
+    <text x="600" y="212" font-size="18" font-weight="400" fill="#cbd5e1">
+      YouTube creators who turned audiences into billion-dollar companies
+    </text>
+
+    <!-- Bottom Feature Pills -->
+    <g font-size="12" font-weight="600" fill="#e2e8f0">
+      <rect x="330" y="242" width="160" height="28" rx="14" fill="rgba(255,0,80,0.18)" stroke="rgba(255,0,80,0.45)" stroke-width="1" />
+      <text x="410" y="260">🏆 Verified Unicorns</text>
+
+      <rect x="510" y="242" width="180" height="28" rx="14" fill="rgba(124,58,237,0.22)" stroke="rgba(124,58,237,0.5)" stroke-width="1" />
+      <text x="600" y="260">🦄 $1B+ Valuations</text>
+
+      <rect x="710" y="242" width="160" height="28" rx="14" fill="rgba(255,208,0,0.15)" stroke="rgba(255,208,0,0.45)" stroke-width="1" />
+      <text x="790" y="260">🌟 Near-Unicorns</text>
+    </g>
+  </g>
+</svg>

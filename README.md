@@ -1,3 +1,12 @@
+![Awesome YouTube Creator Unicorns](assets/banner.svg)
+
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/YouTube-Creator_Economy-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube Creator Economy" />
+  <img src="https://img.shields.io/badge/Unicorns-%241B%2B-gold?style=flat-square" alt="Unicorns $1B+" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 # 🚀 Awesome YouTube Creator Unicorns
 
 A curated list of **YouTube creators** and **creator economy** entrepreneurs who leveraged their audience and platform success to build **billion-dollar companies ($1B+ unicorns)**, along with notable unicorn-scale acquisitions and near-unicorn creator-led startups.
@@ -8,7 +17,7 @@ A curated list of **YouTube creators** and **creator economy** entrepreneurs who
 
 ## 🏆 Verified YouTube Creator Unicorns ($1B+ Companies)
 
-| Creator(s) | YouTube Origin | Company Formed | Peak / Latest Valuation | How It Reached Unicorn Status |
+| 🎬 Creator(s) | 📺 YouTube Origin | 🏢 Company Formed | 💰 Peak / Latest Valuation | 🚀 How It Reached Unicorn Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **Alakh Pandey** | Started posting physics lectures on YouTube in 2016. | **Physics Wallah** *(co-founded with Prateek Maheshwari)* | **$2.8B** *(private, 2024)*; listed on BSE/NSE in Nov 2025 | Became India’s 101st unicorn in June 2022 at a $1.1B valuation after raising $100M, expanding from free YouTube videos into an edtech app and nationwide offline coaching centers. |
 | **Jimmy Donaldson (MrBeast)** | Gained fame for viral stunt and philanthropy videos. | **Beast Industries** *(parent of Feastables, Lunchly, Beast Games)* | **$5B – $5.2B** *(2025–2026)* | Raised $300M in a 2025 Series C led by Alpha Wave Global at a $5.2B valuation, followed by a $200M strategic investment from Bitmine in January 2026. |
@@ -26,4 +35,22 @@ A curated list of **YouTube creators** and **creator economy** entrepreneurs who
   * **Dhar Mann Studios**
   * **Mark Rober’s CrunchLabs**
   * **Emma Chamberlain’s Chamberlain Coffee**
+
+---
+
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-YouTube-Creator-Unicorns&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-YouTube-Creator-Unicorns&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome YouTube Creator Unicorns**! 🙏
+
+If you found this list helpful or inspiring, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it to add more creator-led unicorns
+- 📢 **Sharing** it with friends and fellow builders
+
+☕ **Buy me a coffee / Sponsor my work:** [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
