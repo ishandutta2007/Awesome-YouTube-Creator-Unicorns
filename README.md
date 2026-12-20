@@ -1,12 +1,12 @@
 # 🚀 Awesome YouTube Creator Unicorns
 
-A curated list of YouTube creators who leveraged their audience and platform success to build companies valued at **$1 billion or more** (unicorns), along with notable unicorn-scale acquisitions and near-unicorns.
+A curated list of **YouTube creators** and **creator economy** entrepreneurs who leveraged their audience and platform success to build **billion-dollar companies ($1B+ unicorns)**, along with notable unicorn-scale acquisitions and near-unicorn creator-led startups.
 
 > **Note:** Because most creator-led companies remain private, valuations are typically confirmed only through institutional funding rounds, private equity buy-ins, or public listings.
 
 ---
 
-## 🏆 Verified YouTube Creator Unicorns
+## 🏆 Verified YouTube Creator Unicorns ($1B+ Companies)
 
 | Creator(s) | YouTube Origin | Company Formed | Peak / Latest Valuation | How It Reached Unicorn Status |
 | :--- | :--- | :--- | :--- | :--- |
@@ -17,7 +17,7 @@ A curated list of YouTube creators who leveraged their audience and platform suc
 
 ---
 
-## 🌟 Notable Edge Cases & Near-Unicorns
+## 🌟 Notable Edge Cases & Near-Unicorn Creator Startups
 
 * **Cocomelon (Jay Jeon) — Acquired Unicorn-Scale IP:** Jay Jeon started the children's channel *(originally Checkgate, later ABCkidTV and Cocomelon)* on YouTube in 2006. Rather than raising venture capital as a standalone startup, it was acquired in 2020 by Moonbug Entertainment, which was subsequently bought by Blackstone-backed Candle Media for roughly **$3 billion** in 2021.
 * **Michelle Phan — Merged Into a $1B+ Entity:** The early YouTube beauty pioneer co-founded the makeup subscription startup **Ipsy** in 2011, which reached an **$800 million** valuation in 2015. After Phan stepped back to focus on EM Cosmetics, Ipsy acquired BoxyCharm in 2020 to form BFA Industries—a conglomerate generating over $1 billion in annual revenue.
